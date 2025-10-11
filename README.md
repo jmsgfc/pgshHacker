@@ -7,7 +7,7 @@
 #### 1.2.1 获取Token
 **先打开  Token获取.py  文件  找到 phone="你的电话号码"，将字符串里的文字改成你的电话号码，例如phone="10086"，运行该代码，你会在控制台中获取到一个字符串，如下图所示：**
 
-![CSDN图标](https://i-blog.csdnimg.cn/direct/9ef4d32f3418474eaf8d37fc8a611b97.png"CSDN图标")
+![CSDN图标](/img/接码.png"CSDN图标")
 
 **请你将获得的字符串复制完整（不要带前面的空格）！例如：**<u>34c0025333e42ebe7863caa250bb38bb</u>
 
@@ -16,7 +16,7 @@
 
 就是找到这行代码，将你的Token填入    ck = ""
 
-![CSDN图标](https://i-blog.csdnimg.cn/direct/68de3c27416a4d01b074cf5d80dba1ec.png"CSDN图标")
+![CSDN图标](/img/刷积分.png"CSDN图标")
 
 **最后点击运行代码，就会自动刷积分了，一天只能刷一次。**
 
@@ -51,11 +51,11 @@
 ~~（1）先下载椰子云软件（注册并购买5元卡密，差不多能用一个多学期甚至更久）
 https://wwvn.lanzoul.com/iBuhd35t8ebg   密码:b82r
 （2.1）胖乖生活的项目号是31570，结合下面两个图的指引走：~~
-![CSDN图标](https://i-blog.csdnimg.cn/direct/0f8dc7fc36b84611be38bf46875821ca.jpeg"CSDN图标")
+![CSDN图标](/img/废图1.jpeg"CSDN图标")
 
 	(2.2)胖乖生活软件的操作：
 
-![CSDN图标](https://i-blog.csdnimg.cn/direct/55b9f22f623547918b0bfe9c19ad2f6a.jpeg"CSDN图标"){style="width: 50%; height: 30%;"}
-![CSDN图标](https://i-blog.csdnimg.cn/direct/b325316cf2264e3986ab36bbf136d020.jpeg"CSDN图标"){style="width: 50%; height: 30%;"}
+![CSDN图标](/img/废图2.jpeg"CSDN图标"){style="width: 50%; height: 30%;"}
+![CSDN图标](/img/废图3.jpeg"CSDN图标"){style="width: 50%; height: 30%;"}
 	**（3）做完上面的操作后，退出登录，并选择  支付宝一键登录创建一个新账号，创建完后，退出，再用 你自己的手机号接收验证码登录进去，黑号的问题就解决了（成了新号），你可以继续重复上面 刷积分的操作。**
 "# pgshHacker" 
